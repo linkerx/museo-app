@@ -1,10 +1,10 @@
-var axios = require('axios');
+import axios from 'axios';
 
 /**
  * Api Variables
  */
-var WpUrl = lnk_api_host;
-var WpApiDir = lnk_api_dir;
+var WpUrl = import.meta.env.VITE_WP_API_URL || 'https://admin.emmanozzi.org';
+var WpApiDir = import.meta.env.VITE_WP_API_PREFIX || '/api';
 
 var WpRoute = '/wp/v2';
 var LnkRoute = '/lnk/v1';
@@ -21,7 +21,7 @@ var SidebarsEndpoint = '/sidebars';
 
 var AddQuery = '?_embed';
 
-module.exports = {
+export default {
   /**
    * Lista de Posts
    */

@@ -1,5 +1,5 @@
 
-module.exports = {
+export default {
     generateItemLinkUrl: function(item){
         var site = "";
         var type = "";

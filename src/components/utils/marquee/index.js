@@ -1,5 +1,5 @@
-var React = require('react');
-require('./styles.less');
+import React from 'react';
+import './styles.less';
 
 class Marquee {
   constructor(props) {
